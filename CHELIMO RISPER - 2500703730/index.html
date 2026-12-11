@@ -1,0 +1,244 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit     : IST2108 – Web Systems & Technologies
+     Group           : Group 5 (Member 6)
+     Student Name    : CHELIMO RISPER
+     Registration No.: 25/U/03730/EVE
+     Student Number  : 2500703730
+     Page Theme      : Executive Creative Notebook (Strategy & Market Research)
+
+     SEPARATION OF CONCERNS:
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet)
+       - Behaviour    : script.js  (External JS: Data Graph, Theme & Memo Form)
+
+     DOCUMENT SECTIONS:
+       Section 1 : Executive Notebook Navigation & Theme Toggle (<header>, <nav>)
+       Section 2 : Reversed Masthead (Meta on Left, Taped Polaroid on Right)
+       Section 3 : Two-Column Open Desk Spread (Table + Sticky Notes | Video + Form)
+       Section 4 : Pagination & Semantic Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chelimo Risper (25/U/03730/EVE) – Business Strategy &amp; Research | Group 5</title>
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@400;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS3 Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated HTML5 Connected Analytics Nodes Canvas -->
+  <canvas id="notebook-canvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1: EXECUTIVE NOTEBOOK NAVIGATION (<header> & <nav>)
+         ==================================================================== -->
+    <header>
+      <nav class="note-nav" aria-label="Group 5 Executive Notebook Navigation">
+        <div class="note-title">📓 MY DESK &amp; PORTFOLIO</div>
+        <div class="note-nav-actions">
+          <div class="note-nav-links">
+            <a href="../index.html">⌂ Home</a>
+            <a href="../BIRUNGI RUTH - 2500703715/index.html">1. Ruth (Leader)</a>
+            <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">2. Joel</a>
+            <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">3. Marjo</a>
+            <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">4. Harold</a>
+            <a href="../Ian Bwowe - 2500703749/index.html">5. Ian</a>
+            <a href="index.html" class="active">6. Risper</a>
+          </div>
+          <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">
+            🌙 Dark Mode
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Notebook Spread Card -->
+    <main class="note-card">
+
+      <!-- ==================================================================
+           SECTION 2: REVERSED MASTHEAD (DETAILS LEFT, TAPED POLAROID RIGHT)
+           ================================================================== -->
+      <section class="note-header-split" aria-labelledby="student-name">
+        <div class="note-meta">
+          <div class="id-tape-group">
+            <span class="id-sticker">Member 6 · Group 5</span>
+            <span class="id-sticker coral">Reg: 25/U/03730/EVE</span>
+            <span class="id-sticker coral">Std No: 2500703730</span>
+          </div>
+
+          <h1 id="student-name">CHELIMO RISPER</h1>
+          <p class="reg-memo-line">Registration No: <code>25/U/03730/EVE</code> · Student No: <code>2500703730</code></p>
+
+          <blockquote class="quote-memo">
+            “I plan on paper and deliver in real life — structuring commercial strategy, financial
+            modeling, and data-backed business insights.”
+          </blockquote>
+
+          <address class="contact-memo">
+            <div>📞 <strong>Phone:</strong> <a href="tel:+256789865438">+256 789 865 438</a></div>
+            <div>✉️ <strong>Email:</strong> <a href="mailto:chelimorisper@gmail.com">chelimorisper@gmail.com</a></div>
+          </address>
+        </div>
+
+        <figure class="photo-tape-frame">
+          <img src="photo.jpg" alt="Portrait of Chelimo Risper">
+          <figcaption class="sr-only">Chelimo Risper Portrait</figcaption>
+        </figure>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 3: TWO-COLUMN OPEN DESK SPREAD
+           Left Page  : Market Research Table + Sticky-Note Competency Board
+           Right Page : Featured Strategy Video + Advisory Memo Form
+           ================================================================== -->
+      <div class="notebook-spread-grid">
+
+        <!-- Left Notebook Page -->
+        <div class="spread-col">
+          <section class="note-panel" aria-labelledby="table-heading">
+            <h2 id="table-heading" class="note-heading">My Market Research &amp; Venture Matrix</h2>
+            <p class="note-sub">
+              My validation deliverables structured in semantic HTML5 table markup
+              (<code>&lt;caption&gt;</code>, <code>colspan</code>, and <code>rowspan</code>):
+            </p>
+
+            <div class="table-scroll">
+              <table class="note-table">
+                <caption>Table 7.1: Chelimo Risper (25/U/03730/EVE) – Business Research &amp; Deliverables</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" rowspan="2">Venture Track</th>
+                    <th scope="col" rowspan="2">Research Subject</th>
+                    <th scope="colgroup" colspan="2">Validation Deliverables</th>
+                    <th scope="col" rowspan="2">Status</th>
+                  </tr>
+                  <tr>
+                    <th scope="col">Sample</th>
+                    <th scope="col">Key Insight</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="rowgroup" rowspan="2">Financial E-Services</th>
+                    <td>Digital Micro-Savings for SMEs</td>
+                    <td>120 Retailers</td>
+                    <td>Need instant USSD verification</td>
+                    <td class="status-sky">VALIDATED</td>
+                  </tr>
+                  <tr>
+                    <td>Mobile Wallet Trust Metrics</td>
+                    <td>85 Students</td>
+                    <td>Biometric auth boosts trust by 40%</td>
+                    <td class="status-sky">IN SYNTHESIS</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Technopreneurship (IST2106)</th>
+                    <td colspan="3" class="cell-highlight-sky">
+                      Our Group 5 Venture &amp; Commercialization Plan: Revenue Model, Customer Persona, &amp; Break-Even Curve
+                    </td>
+                    <td class="status-emerald">A+ RATED</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="5" class="tfoot-note">
+                      My Executive Desk · Chelimo Risper (25/U/03730/EVE) · Strategy &amp; Analytics
+                    </td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </section>
+
+          <section class="note-panel sticky-board" aria-labelledby="sticky-heading">
+            <h2 id="sticky-heading" class="note-heading">My Strategic Competencies Board</h2>
+            <p class="note-sub">Core skills and personal research interests pinned on my desk:</p>
+            <div class="sticky-chips">
+              <span class="sticky-tag">💼 Business Strategy &amp; Operations</span>
+              <span class="sticky-tag">📊 Market &amp; Financial Research</span>
+              <span class="sticky-tag">📚 Business Literature</span>
+              <span class="sticky-tag">🎵 Music &amp; Podcasts</span>
+              <span class="sticky-tag">🎬 Cinematic Documentaries</span>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Notebook Page -->
+        <div class="spread-col">
+          <section class="note-panel" aria-labelledby="video-heading">
+            <h2 id="video-heading" class="note-heading">My Business Spotlight – Strategy in Motion</h2>
+            <p class="note-sub">My featured business strategy spotlight playing directly on my page:</p>
+
+            <div class="video-memo-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/wnHW6o8WMas"
+                title="Business Strategy &amp; Execution Motivational Spotlight"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+          </section>
+
+          <section class="note-form" aria-labelledby="form-heading">
+            <h2 id="form-heading" class="sr-only">Business Consultation and Research Dispatch Form</h2>
+            <form id="advisory-memo-form" action="#" method="post">
+              <fieldset>
+                <legend>File a Business Memo with Me</legend>
+
+                <label for="memo-name">Your Full Name *</label>
+                <input type="text" id="memo-name" name="client_name" required placeholder="e.g. Dr. Arthur Pendelton">
+
+                <label for="memo-email">Email Address *</label>
+                <input type="email" id="memo-email" name="client_email" required placeholder="arthur@consulting.org">
+
+                <label for="memo-topic">Consultation Focus Area</label>
+                <select id="memo-topic" name="consultation_topic">
+                  <option value="Market Feasibility Study">Market Feasibility &amp; Competitor Analysis</option>
+                  <option value="Commercialization Plan">Commercialization &amp; Financial Projections</option>
+                  <option value="Academic Coursework Research">IST2106 / IST2108 Academic Collaboration</option>
+                  <option value="Group 5 Operations Advisory">Group 5 Team Operations Strategy</option>
+                </select>
+
+                <label for="memo-body">Project Scope &amp; Questions</label>
+                <textarea id="memo-body" name="project_scope" rows="3" placeholder="Outline your project or research inquiry for me..."></textarea>
+
+                <button type="submit" class="btn-memo-submit">📓 Send Memo to My Desk</button>
+                <div id="memo-alert" class="memo-alert" role="status" aria-live="polite"></div>
+              </fieldset>
+            </form>
+          </section>
+        </div>
+
+      </div>
+
+      <!-- ==================================================================
+           SECTION 4: PAGINATION & FOOTER
+           ================================================================== -->
+      <nav class="pager-note" aria-label="Member Page Navigation">
+        <a href="../Ian Bwowe - 2500703749/index.html">← Previous: Bwowe Ian (Member 5)</a>
+        <a href="../index.html">Return to Our Group 5 Portal ⌂</a>
+      </nav>
+
+      <footer class="note-footer">
+        <p>Chelimo Risper · Reg No: 25/U/03730/EVE · Student No: 2500703730 · IST2108 Group 5</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

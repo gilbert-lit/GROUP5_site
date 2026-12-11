@@ -1,0 +1,279 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit     : IST2108 – Web Systems & Technologies
+     Group           : Group 5 (Member 4)
+     Student Name    : KASIBANTE HAROLD JORUM
+     Registration No.: 25/U/03778/EVE
+     Student Number  : 2500703778
+     Page Theme      : High-Voltage Neo-Brutalist Operations HQ
+
+     SEPARATION OF CONCERNS:
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet)
+       - Behaviour    : script.js  (External JS: Kinetic Geometry, Theme & Form)
+
+     DOCUMENT SECTIONS:
+       Section 1 : Ticker Banner & Neo-Brutalist Navigation (<header>, <nav>)
+       Section 2 : Full-Width Command Masthead & Manifesto
+       Section 3 : Two-Column Command Bento (Dossier Sidebar + Logistics Table)
+       Section 4 : Bottom Action Split (Dispatch Form + Action Media Video)
+       Section 5 : Pagination & Semantic Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kasibante Harold Jorum (25/U/03778/EVE) – Operations &amp; Management | Group 5</title>
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS3 Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated Ticker Tape Banner -->
+  <div class="ticker-tape" aria-hidden="true">
+    <div class="ticker-inner">
+      ⚡ KASIBANTE HAROLD JORUM · REG NO: 25/U/03778/EVE · STUDENT NO: 2500703778 · GROUP 5 MANAGEMENT LEAD · STRATEGY · EXECUTION · BOLD ACTION · OPERATIONAL PRECISION · ⚡ KASIBANTE HAROLD JORUM · REG NO: 25/U/03778/EVE · STUDENT NO: 2500703778 · GROUP 5 MANAGEMENT LEAD ·
+    </div>
+  </div>
+
+  <!-- Animated HTML5 Kinetic Geometry Canvas -->
+  <canvas id="brutalist-canvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1: NEO-BRUTALIST NAVIGATION BAR (<header> & <nav>)
+         ==================================================================== -->
+    <header>
+      <nav class="brutal-nav" aria-label="Group 5 Brutalist Navigation">
+        <div class="nav-title">⚡ MY HAROLD HQ</div>
+        <div class="brutal-nav-actions">
+          <div class="brutal-nav-links">
+            <a href="../index.html">⌂ Home</a>
+            <a href="../BIRUNGI RUTH - 2500703715/index.html">1. Ruth (Leader)</a>
+            <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">2. Joel</a>
+            <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">3. Marjo</a>
+            <a href="index.html" class="active">4. Harold</a>
+            <a href="../Ian Bwowe - 2500703749/index.html">5. Ian</a>
+            <a href="../CHELIMO RISPER - 2500703730/index.html">6. Risper</a>
+          </div>
+          <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">
+            🌙 Dark Mode
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Brutalist Command Card -->
+    <main class="brutal-card">
+
+      <!-- ==================================================================
+           SECTION 2: FULL-WIDTH COMMAND MASTHEAD
+           ================================================================== -->
+      <section class="command-masthead" aria-labelledby="student-name">
+        <div class="badge-tag-row">
+          <span class="b-tag">Member 4 · Group 5</span>
+          <span class="b-tag red">Reg: 25/U/03778/EVE</span>
+          <span class="b-tag red">Std No: 2500703778</span>
+        </div>
+
+        <h1 id="student-name">KASIBANTE HAROLD JORUM</h1>
+        <p class="reg-banner-line">Registration No: <code>25/U/03778/EVE</code> · Student No: <code>2500703778</code></p>
+
+        <blockquote class="manifesto">
+          “I stay organised, bold, and always in charge — transforming chaos into disciplined
+          operational strategy and high-impact team leadership.”
+        </blockquote>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 3: COMMAND BENTO (DOSSIER SIDEBAR + LOGISTICS TABLE)
+           ================================================================== -->
+      <div class="command-grid">
+
+        <!-- Left Dossier Sidebar -->
+        <aside class="dossier-col">
+          <figure class="photo-block">
+            <img src="photo.jpg" alt="Portrait of Kasibante Harold Jorum">
+            <figcaption class="photo-stamp">MGMT · LEAD</figcaption>
+          </figure>
+
+          <div class="kpi-strip">
+            <div class="kpi-box">
+              <span class="kpi-num">OPS</span>
+              <span class="kpi-lbl">Lead Role</span>
+            </div>
+            <div class="kpi-box">
+              <span class="kpi-num">2026</span>
+              <span class="kpi-lbl">Cohort</span>
+            </div>
+          </div>
+
+          <address class="contact-box">
+            <a href="tel:+256701692683">📞 +256 701 692 683</a>
+            <a href="mailto:kasibanteharold@gmail.com">✉️ kasibanteharold@gmail.com</a>
+          </address>
+
+          <div class="competency-panel">
+            <h2 class="brutal-subhead">My Strategic Competencies</h2>
+            <div class="skill-grid">
+              <span class="skill-tag">⚡ Project Management</span>
+              <span class="skill-tag">📈 Strategic Operations</span>
+              <span class="skill-tag">👗 Fashion &amp; Executive Style</span>
+              <span class="skill-tag">🎵 Music Direction</span>
+              <span class="skill-tag">🪩 Event Production</span>
+            </div>
+          </div>
+        </aside>
+
+        <!-- Right Main Panel: Operational Logistics Table -->
+        <section class="command-table-panel" aria-labelledby="table-heading">
+          <h2 id="table-heading" class="brutal-heading">My Operational Event &amp; Resource Logistics</h2>
+          <p class="brutal-lead">
+            Here is my Group 5 execution schedule structured with semantic HTML5 table markup
+            (<code>&lt;caption&gt;</code>, <code>colspan</code>, and <code>rowspan</code>):
+          </p>
+
+          <div class="table-scroll">
+            <table class="brutal-table">
+              <caption>Table 5.1: Kasibante Harold Jorum (25/U/03778/EVE) – Project Execution Schedule</caption>
+              <thead>
+                <tr>
+                  <th scope="col" rowspan="2">Phase</th>
+                  <th scope="col" rowspan="2">Operation Focus</th>
+                  <th scope="colgroup" colspan="2">Timeline Allocation</th>
+                  <th scope="col" rowspan="2">Leadership Oversight</th>
+                </tr>
+                <tr>
+                  <th scope="col">Start Date</th>
+                  <th scope="col">Final Review</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="rowgroup" rowspan="2">Phase 1: Sprint Setup</th>
+                  <td>Requirement Analysis &amp; Work Breakdown</td>
+                  <td>Nov 10, 2026</td>
+                  <td>Nov 16, 2026</td>
+                  <td class="cell-bold">Harold Jorum (Me)</td>
+                </tr>
+                <tr>
+                  <td>Asset Auditing &amp; Individual Photo Curation</td>
+                  <td>Nov 18, 2026</td>
+                  <td>Nov 24, 2026</td>
+                  <td class="cell-bold">Our Group 5 Team</td>
+                </tr>
+                <tr>
+                  <th scope="row">Phase 2: Live Deployment</th>
+                  <td colspan="3" class="cell-highlight-red">
+                    Free Static Cloud Hosting + Live Web Systems Validation &amp; Viva Presentation
+                  </td>
+                  <td class="status-red">ACTIVE NOW</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="5" class="tfoot-brutal">
+                    My Harold HQ · 25/U/03778/EVE · IST2108 Operations &amp; Delivery Control Log
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ==================================================================
+           SECTION 4: BOTTOM ACTION SPLIT (DISPATCH FORM + VIDEO STREAM)
+           ================================================================== -->
+      <div class="action-split-grid">
+
+        <!-- Left: Management & Event Dispatch Form -->
+        <section class="brutal-form" aria-labelledby="form-heading">
+          <h2 id="form-heading" class="sr-only">Management and Event Dispatch Form</h2>
+          <form id="brutal-event-form" action="#" method="post">
+            <fieldset>
+              <legend>MANAGEMENT &amp; EVENT DISPATCH</legend>
+
+              <label for="b-name">Your Full Name *</label>
+              <input type="text" id="b-name" name="client_name" required placeholder="e.g. Commander Marcus">
+
+              <label for="b-email">Email Address *</label>
+              <input type="email" id="b-email" name="client_email" required placeholder="marcus@operations.com">
+
+              <label for="b-event">Operation / Project Title *</label>
+              <input type="text" id="b-event" name="operation_title" required placeholder="e.g. Campus Event Logistics / System Overhaul">
+
+              <label for="b-urgency">Priority Level</label>
+              <select id="b-urgency" name="priority_level">
+                <option value="Standard">Normal Operations Priority</option>
+                <option value="High Voltage">High-Voltage Critical Sprint</option>
+                <option value="Urgent">Emergency Deployment Check</option>
+              </select>
+
+              <label for="b-details">Project Logistics &amp; Details</label>
+              <textarea id="b-details" name="logistics_details" rows="3" placeholder="Outline deliverables, deadlines, and requirements for me..."></textarea>
+
+              <button type="submit" class="btn-brutal-submit">⚡ SEND INSTRUCTION TO ME</button>
+              <div id="brutal-alert" class="brutal-alert" role="status" aria-live="polite"></div>
+            </fieldset>
+          </form>
+        </section>
+
+        <!-- Right: Active Embedded Fashion Video Stream -->
+        <section class="brutal-video-panel" aria-labelledby="video-heading">
+          <h2 id="video-heading" class="brutal-heading">My Fashion &amp; Style Stream</h2>
+          <p class="brutal-lead">
+            My featured fashion video stream playing directly on my page:
+          </p>
+
+          <div class="video-brutal-wrap">
+            <iframe
+              src="https://www.youtube.com/embed/rMJx_NfqK18"
+              title="Kasibante Harold Fashion and Style Video"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div>
+            <a
+              href="https://youtu.be/rMJx_NfqK18?si=2Fjnpm9vIl9LTzg4"
+              target="_blank"
+              rel="noopener"
+              class="btn-brutal-link">
+              🔗 Open My Fashion Video on YouTube ↗
+            </a>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- ==================================================================
+           SECTION 5: PAGINATION & FOOTER
+           ================================================================== -->
+      <nav class="pager-brutal" aria-label="Member Page Navigation">
+        <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">← Previous: Nakabugo Marjo (Member 3)</a>
+        <a href="../Ian Bwowe - 2500703749/index.html">Next: Bwowe Ian (Member 5) →</a>
+      </nav>
+
+      <footer class="brutal-footer">
+        <p>Kasibante Harold Jorum · Reg No: 25/U/03778/EVE · Student No: 2500703778 · IST2108 Group 5</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

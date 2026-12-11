@@ -1,0 +1,286 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit     : IST2108 – Web Systems & Technologies
+     Group           : Group 5 (Member 5)
+     Student Name    : BWOWE IAN
+     Registration No.: 25/U/03749/PS
+     Student Number  : 2500703749
+     Page Theme      : Stadium Athletic Pitch (Rugby & Fullstack Engineering)
+
+     SEPARATION OF CONCERNS:
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet)
+       - Behaviour    : script.js  (External JS: Stadium Sparks, Theme & Form)
+
+     DOCUMENT SECTIONS:
+       Section 1 : Stadium Navigation Bar & Theme Toggle (<header>, <nav>)
+       Section 2 : Matchday Jersey Banner & Athlete Telemetry Strip
+       Section 3 : Full-Width Season Performance Scoreboard Table
+       Section 4 : Dual-Wing Playbook (Disciplines + Form | Rugby Video + Quote)
+       Section 5 : Pagination & Semantic Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bwowe Ian (25/U/03749/PS) – Rugby Athletics &amp; Fullstack Dev | Group 5</title>
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,600;0,700;0,800;1,700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS3 Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated HTML5 Rising Gold Stadium Sparks Canvas -->
+  <canvas id="athletic-canvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1: STADIUM NAVIGATION BAR (<header> & <nav>)
+         ==================================================================== -->
+    <header>
+      <nav class="stadium-nav" aria-label="Group 5 Stadium Navigation">
+        <div class="stadium-title">🏉 MY PITCH &amp; PULSE LAB</div>
+        <div class="stadium-nav-actions">
+          <div class="stadium-nav-links">
+            <a href="../index.html">⌂ Home</a>
+            <a href="../BIRUNGI RUTH - 2500703715/index.html">1. Ruth (Leader)</a>
+            <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">2. Joel</a>
+            <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">3. Marjo</a>
+            <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">4. Harold</a>
+            <a href="index.html" class="active">5. Ian</a>
+            <a href="../CHELIMO RISPER - 2500703730/index.html">6. Risper</a>
+          </div>
+          <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">
+            🌙 Dark Mode
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Stadium Card -->
+    <main class="stadium-card">
+
+      <!-- ==================================================================
+           SECTION 2: MATCHDAY JERSEY SPOTLIGHT & TELEMETRY STRIP
+           ================================================================== -->
+      <section class="stadium-header" aria-labelledby="student-name">
+        <div class="header-meta">
+          <div class="badge-stadium-row">
+            <span class="badge-tag">Member 5 · Group 5</span>
+            <span class="badge-tag dark">Reg: 25/U/03749/PS</span>
+            <span class="badge-tag dark">Std No: 2500703749</span>
+          </div>
+
+          <h1 id="student-name">BWOWE IAN</h1>
+          <p class="reg-tag-line">Registration No: <code>25/U/03749/PS</code> · Student No: <code>2500703749</code></p>
+
+          <blockquote class="stadium-quote">
+            “I tackle bugs and rugby opponents alike with discipline, unstoppable drive, and
+            high-speed execution.”
+          </blockquote>
+
+          <div class="matchday-telemetry">
+            <div class="tele-box">
+              <span class="tele-num">6 Tries</span>
+              <span class="tele-lbl">Inter-Hall</span>
+            </div>
+            <div class="tele-box">
+              <span class="tele-num">2 Assists</span>
+              <span class="tele-lbl">Backline</span>
+            </div>
+            <div class="tele-box">
+              <span class="tele-num">Fullstack</span>
+              <span class="tele-lbl">Code Stack</span>
+            </div>
+            <div class="tele-box">
+              <span class="tele-num">#5</span>
+              <span class="tele-lbl">Group 5</span>
+            </div>
+          </div>
+
+          <address class="contact-pill-row">
+            <a href="tel:+256702352577">📞 +256 702 352 577</a>
+            <a href="mailto:ianbwowe@gmail.com">✉️ ianbwowe@gmail.com</a>
+          </address>
+        </div>
+
+        <figure class="photo-stadium-wrap">
+          <img src="photo.jpg" alt="Portrait of Bwowe Ian">
+          <figcaption class="player-number">#5</figcaption>
+        </figure>
+      </section>
+
+      <div class="stadium-body">
+
+        <!-- ================================================================
+             SECTION 3: FULL-WIDTH TOP SEASON SCOREBOARD TABLE
+             ================================================================ -->
+        <section class="scoreboard-banner" aria-labelledby="scoreboard-heading">
+          <h2 id="scoreboard-heading" class="stadium-heading">My Season Performance &amp; Sprint Scoreboard</h2>
+          <p class="stadium-sub">
+            My athletic and engineering milestones tracked in semantic HTML5 table markup
+            (<code>&lt;caption&gt;</code>, <code>rowspan</code>, and <code>colspan</code>):
+          </p>
+
+          <div class="table-scroll">
+            <table class="stadium-table">
+              <caption>Table 6.1: Bwowe Ian (25/U/03749/PS) – Athletic &amp; Software Engineering Performance Metrics</caption>
+              <thead>
+                <tr>
+                  <th scope="col" rowspan="2">Arena</th>
+                  <th scope="col" rowspan="2">Match / Milestone</th>
+                  <th scope="colgroup" colspan="2">Stats Metric</th>
+                  <th scope="col" rowspan="2">Result / Grade</th>
+                </tr>
+                <tr>
+                  <th scope="col">Target</th>
+                  <th scope="col">Delivered</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="rowgroup" rowspan="2">Rugby Tournament</th>
+                  <td>Makerere Inter-Hall Championship</td>
+                  <td>5 Tries</td>
+                  <td>6 Tries, 2 Assists</td>
+                  <td class="result-win">WIN (28 - 14)</td>
+                </tr>
+                <tr>
+                  <td>National Varsity 7s Circuit</td>
+                  <td>Top 4 Finish</td>
+                  <td>Semi-Finalist</td>
+                  <td class="result-win">PODIUM SILVER</td>
+                </tr>
+                <tr>
+                  <th scope="row">Web Systems Development</th>
+                  <td>IST2108 Semester Project (Our Group 5)</td>
+                  <td>Semantic Web</td>
+                  <td>HTML5 + CSS3 + JS</td>
+                  <td class="result-win">100% DISTINCTION</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="5" class="tfoot-stadium">
+                    My Pitch &amp; Pulse Lab · Bwowe Ian (25/U/03749/PS) · Makerere University Group 5
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <!-- ================================================================
+             SECTION 4: DUAL-WING PLAYBOOK (DISCIPLINES + FORM | VIDEO)
+             ================================================================ -->
+        <div class="stadium-dual-wing">
+
+          <!-- Left Wing: Disciplines + Connect Form -->
+          <div class="wing-col">
+            <section class="wing-panel" aria-labelledby="disciplines-heading">
+              <h2 id="disciplines-heading" class="stadium-heading">My Athletic &amp; Technical Disciplines</h2>
+              <div class="chips-section">
+                <span class="athletic-chip">🏉 Rugby Athletics &amp; Backline Play</span>
+                <span class="athletic-chip">💻 Software &amp; Fullstack Programming</span>
+                <span class="athletic-chip">⚽ Competitive Football &amp; Sports</span>
+                <span class="athletic-chip">🎬 Cinema &amp; Action Film Analysis</span>
+                <span class="athletic-chip">🎵 Rhythm &amp; Gym Motivation Soundtracks</span>
+              </div>
+            </section>
+
+            <section class="stadium-form" aria-labelledby="form-heading">
+              <h2 id="form-heading" class="sr-only">Athletic and Code Connect Form</h2>
+              <form id="stadium-session-form" action="#" method="post">
+                <fieldset>
+                  <legend>CONNECT WITH ME (RUGBY &amp; CODE)</legend>
+
+                  <label for="ath-name">Your Full Name *</label>
+                  <input type="text" id="ath-name" name="athlete_name" required placeholder="e.g. Captain Dan">
+
+                  <label for="ath-email">Email Address *</label>
+                  <input type="email" id="ath-email" name="athlete_email" required placeholder="dan@rugbyclub.com">
+
+                  <label for="ath-type">Select Connection Track</label>
+                  <select id="ath-type" name="connection_track">
+                    <option value="Rugby Training &amp; Sprints">Rugby Skills &amp; Sprint Conditioning</option>
+                    <option value="Fullstack Pair Programming">Fullstack Coding &amp; Pair Programming</option>
+                    <option value="Group 5 Strategy Sync">Group 5 Academic Review Session</option>
+                  </select>
+
+                  <label for="ath-notes">Training Notes / Goals</label>
+                  <textarea id="ath-notes" name="training_notes" rows="3" placeholder="Tell me about your sprint goals or coding challenge..."></textarea>
+
+                  <button type="submit" class="btn-stadium-submit">🏉 SEND SESSION REQUEST TO ME</button>
+                  <div id="stadium-alert" class="stadium-alert" role="status" aria-live="polite"></div>
+                </fieldset>
+              </form>
+            </section>
+          </div>
+
+          <!-- Right Wing: Active Embedded Rugby Video Stream -->
+          <div class="wing-col">
+            <section class="wing-panel video-wing" aria-labelledby="video-heading">
+              <h2 id="video-heading" class="stadium-heading">Featured Video Clip – My Action Stream</h2>
+              <p class="stadium-sub">
+                My featured rugby highlights stream playing directly on my page:
+              </p>
+
+              <div class="video-pitch-wrap">
+                <iframe
+                  src="https://www.youtube.com/embed/otAcoEpXDhk"
+                  title="Bwowe Ian Uganda Rugby Sevens Highlights Clip"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+                </iframe>
+              </div>
+
+              <div class="playbook-note">
+                <h3>⚡ My Matchday &amp; Sprint Philosophy</h3>
+                <p>
+                  Whether I am reading defensive gaps on the rugby pitch or refactoring backend logic
+                  for our IST2108 web project, speed, teamwork, and disciplined execution always win.
+                </p>
+              </div>
+
+              <div>
+                <a
+                  href="https://youtu.be/otAcoEpXDhk?si=GF2k0bhZVwgubJLR"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-pitch-link">
+                  🔗 Open My Video on YouTube ↗
+                </a>
+              </div>
+            </section>
+          </div>
+
+        </div>
+
+        <!-- ================================================================
+             SECTION 5: PAGINATION & FOOTER
+             ================================================================ -->
+        <nav class="stadium-pager" aria-label="Member Page Navigation">
+          <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">← Previous: Kasibante Harold (Member 4)</a>
+          <a href="../CHELIMO RISPER - 2500703730/index.html">Next: Chelimo Risper (Member 6) →</a>
+        </nav>
+
+        <footer class="stadium-footer">
+          <p>Bwowe Ian · Reg No: 25/U/03749/PS · Student No: 2500703749 · IST2108 Group 5</p>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

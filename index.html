@@ -1,0 +1,595 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit : IST2108 – Web Systems & Technologies
+     Assignment  : Group 5 Practical Website Project
+     File        : index.html (Main Group 5 Portal Page)
+     Authors     : Group 5 Members
+                   1. Birungi Ruth Akao         (25/U/03715/PS  | 2500703715) - Leader
+                   2. Katusiime Joel Gilbert    (25/U/03786/EVE | 2500703786)
+                   3. Nakabugo Marjo Nabatanzi  (25/U/03959/PS  | 2500703959)
+                   4. Kasibante Harold Jorum    (25/U/03778/EVE | 2500703778)
+                   5. Bwowe Ian                 (25/U/03749/PS  | 2500703749)
+                   6. Chelimo Risper            (25/U/03730/EVE | 2500703730)
+
+     DOCUMENT STRUCTURE (SEPARATION OF CONCERNS):
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet with Dark & Light Modes)
+       - Behaviour    : script.js  (External JavaScript Canvas, Theme & Form Logic)
+
+     SECTIONS IN THIS DOCUMENT:
+       Section 1 : Semantic Header, Primary Navigation & Theme Toggle
+       Section 2 : Hero Introduction & Project Metrics
+       Section 3 : Team Member Cards & Framed Portraits (<article>, <figure>)
+       Section 4 : Master Directory Table (<table>, <caption>, <thead>, <tfoot>)
+       Section 5 : Active Embedded Video Clips (<iframe> media players)
+       Section 6 : Interactive HTML Frames Viewer (<iframe name="...">)
+       Section 7 : Group 5 Contact Form (<form>, <fieldset>, <legend>)
+       Section 8 : Semantic Page Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Our official Group 5 IST2108 Web Systems & Technologies Project Portal at Makerere University.">
+  <title>Group 5 – Our Team Portal | IST2108 Web Systems</title>
+
+  <!-- External Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- External Stylesheet (Strict Separation of HTML & CSS) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated HTML5 Canvas & Ambient Background Elements (Controlled by script.js & style.css) -->
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <div class="orb orb-1" aria-hidden="true"></div>
+  <div class="orb orb-2" aria-hidden="true"></div>
+  <div class="orb orb-3" aria-hidden="true"></div>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1: SEMANTIC HEADER, PRIMARY NAVIGATION & THEME TOGGLE
+         Demonstrates: <header>, <nav>, <ul>, <li>, and relative hyperlinks
+         ==================================================================== -->
+    <header class="site-header">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">G5</div>
+        <div class="brand-text">
+          <h1>GROUP 5 PORTAL</h1>
+          <span>Makerere University · CoCIS · IST2108</span>
+        </div>
+      </div>
+
+      <nav class="header-nav-group" aria-label="Main Group 5 Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="BIRUNGI RUTH - 2500703715/index.html">Ruth (Leader)</a></li>
+          <li><a href="KATUSIIME JOEL GILBERT - 2500703786/index.html">Joel</a></li>
+          <li><a href="NAKABUGO MARJO NABATANZI - 2500703959/index.html">Marjo</a></li>
+          <li><a href="KASIBANTE HAROLD JORUM - 2500703778/index.html">Harold</a></li>
+          <li><a href="Ian Bwowe - 2500703749/index.html">Ian</a></li>
+          <li><a href="CHELIMO RISPER - 2500703730/index.html">Risper</a></li>
+        </ul>
+        <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">
+          ☀️ Light Mode
+        </button>
+      </nav>
+    </header>
+
+    <main>
+
+      <!-- ====================================================================
+           SECTION 2: HERO INTRODUCTION & PROJECT METRICS
+           ==================================================================== -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="badge-tag">⚡ IST2108 Web Systems &amp; Technologies · Our Group 5 Coursework</div>
+        <h2 id="hero-heading">Welcome to <span class="highlight">Our Group 5</span> Portal</h2>
+        <p>
+          We are six Information Systems students at Makerere University bringing together our
+          passions in software engineering, Oracle database administration, photography, rugby
+          athletics, fashion entrepreneurship, and strategic business management. We independently
+          created each of our personal pages using separate HTML5, CSS3, and JavaScript files.
+        </p>
+
+        <div class="stats-row">
+          <div class="stat-box">
+            <span class="num">06</span>
+            <span class="lbl">Group Members</span>
+          </div>
+          <div class="stat-box">
+            <span class="num">06</span>
+            <span class="lbl">Unique Page Layouts</span>
+          </div>
+          <div class="stat-box">
+            <span class="num">100%</span>
+            <span class="lbl">Separated HTML / CSS / JS</span>
+          </div>
+          <div class="stat-box">
+            <span class="num">Live</span>
+            <span class="lbl">Videos &amp; HTML Frames</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 3: TEAM MEMBER CARDS & FRAMED IMAGES
+           Demonstrates: <section>, <article>, <figure>, <figcaption>, <img>
+           ==================================================================== -->
+      <section aria-labelledby="profiles-heading">
+        <h3 id="profiles-heading" class="section-title">Our Team Member Profiles</h3>
+
+        <div class="team-grid">
+          <!-- Member 1: Birungi Ruth Akao (Group Leader) -->
+          <article class="member-card">
+            <figure class="card-top">
+              <img src="BIRUNGI RUTH - 2500703715/photo.jpg" alt="Portrait of Birungi Ruth Akao, Group 5 Leader">
+              <figcaption class="role-badge leader">Group Leader</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>BIRUNGI RUTH AKAO</h3>
+              <p class="id-line">
+                <span class="reg-no">Reg: 25/U/03715/PS</span>
+                <span class="student-no">Std No: 2500703715</span>
+              </p>
+              <p class="quote">“I lead our team one line of code at a time with precision, structure, and vision.”</p>
+              <div class="tag-list">
+                <span>💻 Programming</span>
+                <span>🎬 Movies</span>
+                <span>🎵 Music</span>
+                <span>📚 Books</span>
+              </div>
+              <div class="card-footer">
+                <a href="BIRUNGI RUTH - 2500703715/index.html" class="btn-profile">Open My Cyber Terminal Page →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 2: Katusiime Joel Gilbert -->
+          <article class="member-card">
+            <figure class="card-top">
+              <img src="KATUSIIME JOEL GILBERT - 2500703786/photo.jpg" alt="Portrait of Katusiime Joel Gilbert" class="photo-focus-lower">
+              <figcaption class="role-badge">Member 2</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>KATUSIIME JOEL GILBERT</h3>
+              <p class="id-line">
+                <span class="reg-no">Reg: 25/U/03786/EVE</span>
+                <span class="student-no">Std No: 2500703786</span>
+              </p>
+              <p class="quote">“I frame the world through my camera lens, then structure it with Java and C++.”</p>
+              <div class="tag-list">
+                <span>📸 Photography</span>
+                <span>⚡ C++ &amp; Java</span>
+                <span>🗄️ Oracle DB</span>
+                <span>👗 Fashion</span>
+              </div>
+              <div class="card-footer">
+                <a href="KATUSIIME JOEL GILBERT - 2500703786/index.html" class="btn-profile">Open My Neon Studio Page →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 3: Nakabugo Marjo Nabatanzi -->
+          <article class="member-card">
+            <figure class="card-top">
+              <img src="NAKABUGO MARJO NABATANZI - 2500703959/photo.jpg" alt="Portrait of Nakabugo Marjo Nabatanzi">
+              <figcaption class="role-badge">Member 3</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>NAKABUGO MARJO NABATANZI</h3>
+              <p class="id-line">
+                <span class="reg-no">Reg: 25/U/03959/PS</span>
+                <span class="student-no">Std No: 2500703959</span>
+              </p>
+              <p class="quote">“Good business smells like success — I merge elegance, fragrance, and commerce.”</p>
+              <div class="tag-list">
+                <span>🌸 Business</span>
+                <span>👗 Fashion</span>
+                <span>🌷 Scents</span>
+                <span>🎵 Music</span>
+              </div>
+              <div class="card-footer">
+                <a href="NAKABUGO MARJO NABATANZI - 2500703959/index.html" class="btn-profile">Open My Haute Couture Page →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 4: Kasibante Harold Jorum -->
+          <article class="member-card">
+            <figure class="card-top">
+              <img src="KASIBANTE HAROLD JORUM - 2500703778/photo.jpg" alt="Portrait of Kasibante Harold Jorum">
+              <figcaption class="role-badge">Member 4</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>KASIBANTE HAROLD JORUM</h3>
+              <p class="id-line">
+                <span class="reg-no">Reg: 25/U/03778/EVE</span>
+                <span class="student-no">Std No: 2500703778</span>
+              </p>
+              <p class="quote">“I stay organised, bold, and always in charge of strategic operations and project delivery.”</p>
+              <div class="tag-list">
+                <span>⚡ Management</span>
+                <span>👗 Fashion</span>
+                <span>🎵 Music</span>
+                <span>🪩 Clubbing</span>
+              </div>
+              <div class="card-footer">
+                <a href="KASIBANTE HAROLD JORUM - 2500703778/index.html" class="btn-profile">Open My Brutalist HQ Page →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 5: Bwowe Ian -->
+          <article class="member-card">
+            <figure class="card-top">
+              <img src="Ian Bwowe - 2500703749/photo.jpg" alt="Portrait of Bwowe Ian">
+              <figcaption class="role-badge">Member 5</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>BWOWE IAN</h3>
+              <p class="id-line">
+                <span class="reg-no">Reg: 25/U/03749/PS</span>
+                <span class="student-no">Std No: 2500703749</span>
+              </p>
+              <p class="quote">“I tackle bugs and rugby opponents alike with agility, speed, and endurance.”</p>
+              <div class="tag-list">
+                <span>🏉 Rugby</span>
+                <span>💻 Programming</span>
+                <span>⚽ Sports</span>
+                <span>🎬 Movies</span>
+              </div>
+              <div class="card-footer">
+                <a href="Ian Bwowe - 2500703749/index.html" class="btn-profile">Open My Stadium Pitch Page →</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Member 6: Chelimo Risper -->
+          <article class="member-card">
+            <figure class="card-top">
+              <img src="CHELIMO RISPER - 2500703730/photo.jpg" alt="Portrait of Chelimo Risper">
+              <figcaption class="role-badge">Member 6</figcaption>
+            </figure>
+            <div class="card-body">
+              <h3>CHELIMO RISPER</h3>
+              <p class="id-line">
+                <span class="reg-no">Reg: 25/U/03730/EVE</span>
+                <span class="student-no">Std No: 2500703730</span>
+              </p>
+              <p class="quote">“I plan on paper and deliver in real life — turning insights into high-impact execution.”</p>
+              <div class="tag-list">
+                <span>📓 Business</span>
+                <span>📊 Analytics</span>
+                <span>📚 Literature</span>
+                <span>🎵 Music</span>
+              </div>
+              <div class="card-footer">
+                <a href="CHELIMO RISPER - 2500703730/index.html" class="btn-profile">Open My Executive Desk Page →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 4: MASTER DIRECTORY TABLE
+           Demonstrates: <table>, <caption>, <thead>, <tbody>, <tfoot>,
+                         scope attributes, and colspan formatting
+           ==================================================================== -->
+      <section class="table-card" aria-labelledby="directory-heading">
+        <h3 id="directory-heading">Our Group 5 Registration &amp; Specialization Matrix</h3>
+        <p class="section-lead">
+          Here is our complete Group 5 roster and registration record structured using semantic HTML5
+          table elements (<code>&lt;caption&gt;</code>, <code>&lt;thead&gt;</code>,
+          <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, <code>scope</code>, and <code>colspan</code>).
+        </p>
+
+        <table class="styled-table">
+          <caption>Table 1.1: Our Makerere University Group 5 Roster and Page Index</caption>
+          <thead>
+            <tr>
+              <th scope="col">No.</th>
+              <th scope="col">Full Student Name</th>
+              <th scope="col">Registration No.</th>
+              <th scope="col">Student No.</th>
+              <th scope="col">Role</th>
+              <th scope="col">Primary Skills</th>
+              <th scope="col">Status</th>
+              <th scope="col">Profile Page</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><strong>BIRUNGI Ruth Akao</strong></td>
+              <td><code>25/U/03715/PS</code></td>
+              <td>2500703715</td>
+              <td>Group Leader</td>
+              <td>Software Engineering, Python, Web</td>
+              <td><span class="status-tag active">Active</span></td>
+              <td><a href="BIRUNGI RUTH - 2500703715/index.html" class="table-link">View Page ↗</a></td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><strong>KATUSIIME Joel Gilbert</strong></td>
+              <td><code>25/U/03786/EVE</code></td>
+              <td>2500703786</td>
+              <td>Member</td>
+              <td>Photography, C++, Java, Oracle DB</td>
+              <td><span class="status-tag active">Active</span></td>
+              <td><a href="KATUSIIME JOEL GILBERT - 2500703786/index.html" class="table-link">View Page ↗</a></td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><strong>NAKABUGO Marjo Nabatanzi</strong></td>
+              <td><code>25/U/03959/PS</code></td>
+              <td>2500703959</td>
+              <td>Member</td>
+              <td>Business Operations, Fashion Brand Mgt</td>
+              <td><span class="status-tag active">Active</span></td>
+              <td><a href="NAKABUGO MARJO NABATANZI - 2500703959/index.html" class="table-link">View Page ↗</a></td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><strong>KASIBANTE Harold Jorum</strong></td>
+              <td><code>25/U/03778/EVE</code></td>
+              <td>2500703778</td>
+              <td>Member</td>
+              <td>Project Leadership, Event Management</td>
+              <td><span class="status-tag active">Active</span></td>
+              <td><a href="KASIBANTE HAROLD JORUM - 2500703778/index.html" class="table-link">View Page ↗</a></td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><strong>BWOWE Ian</strong></td>
+              <td><code>25/U/03749/PS</code></td>
+              <td>2500703749</td>
+              <td>Member</td>
+              <td>Rugby Athletics, Fullstack Development</td>
+              <td><span class="status-tag active">Active</span></td>
+              <td><a href="Ian Bwowe - 2500703749/index.html" class="table-link">View Page ↗</a></td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><strong>CHELIMO Risper</strong></td>
+              <td><code>25/U/03730/EVE</code></td>
+              <td>2500703730</td>
+              <td>Member</td>
+              <td>Business Strategy, Market Research</td>
+              <td><span class="status-tag active">Active</span></td>
+              <td><a href="CHELIMO RISPER - 2500703730/index.html" class="table-link">View Page ↗</a></td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="4" class="tfoot-label">Department &amp; Cohort:</td>
+              <td colspan="4" class="tfoot-value">Department of Information Systems · Year 2 Semester 1 (2026/2027)</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 5: ACTIVE EMBEDDED VIDEO CLIPS
+           Demonstrates: Responsive <iframe> video embeds playing directly on page
+           ==================================================================== -->
+      <section aria-labelledby="videos-heading">
+        <h3 id="videos-heading" class="section-title">Our Featured Video Clips &amp; Media</h3>
+
+        <div class="video-grid">
+          <!-- Clip 1: Ian Bwowe -->
+          <article class="video-card">
+            <h4>Bwowe Ian (25/U/03749/PS) – My Rugby Highlights</h4>
+            <p>Featured rugby highlights clip I selected for our Group 5 showcase.</p>
+            <div class="video-frame-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/otAcoEpXDhk"
+                title="Ian Bwowe Featured Video Clip"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="video-ext-link">
+              <a href="https://youtu.be/otAcoEpXDhk?si=GF2k0bhZVwgubJLR" target="_blank" rel="noopener">
+                Open YouTube video in new tab ↗
+              </a>
+            </p>
+          </article>
+
+          <!-- Clip 2: Nakabugo Marjo Nabatanzi -->
+          <article class="video-card">
+            <h4>Nakabugo Marjo (25/U/03959/PS) – Lifestyle &amp; Beauty Clip</h4>
+            <p>Featured lifestyle and beauty video clip I curated for our showcase.</p>
+            <div class="video-frame-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/ftcZrl3K9XQ"
+                title="Nakabugo Marjo Featured Video Clip"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="video-ext-link">
+              <a href="https://youtu.be/ftcZrl3K9XQ?si=CDMepoqG05_4hBVP" target="_blank" rel="noopener">
+                Open YouTube video in new tab ↗
+              </a>
+            </p>
+          </article>
+
+          <!-- Clip 3: Kasibante Harold Jorum -->
+          <article class="video-card">
+            <h4>Kasibante Harold (25/U/03778/EVE) – Fashion &amp; Style Clip</h4>
+            <p>Featured fashion and lifestyle stream I selected for our showcase.</p>
+            <div class="video-frame-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/rMJx_NfqK18"
+                title="Kasibante Harold Fashion Video Clip"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="video-ext-link">
+              <a href="https://youtu.be/rMJx_NfqK18?si=2Fjnpm9vIl9LTzg4" target="_blank" rel="noopener">
+                Open YouTube video in new tab ↗
+              </a>
+            </p>
+          </article>
+
+          <!-- Clip 4: Birungi Ruth Akao (Instagram Reel Embed) -->
+          <article class="video-card">
+            <h4>Birungi Ruth (25/U/03715/PS) – Instagram Reel Spotlight</h4>
+            <p>Featured Instagram Reel stream I shared on our Group 5 portal.</p>
+            <div class="video-frame-wrap ig-reel-wrap">
+              <iframe
+                src="https://www.instagram.com/reel/DZia81EOym8/embed/"
+                title="Birungi Ruth Instagram Reel"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+            <p class="video-ext-link accent">
+              <a href="https://www.instagram.com/reel/DZia81EOym8/?cnvx=YTQ1YXNlaTl5cjR4........." target="_blank" rel="noopener">
+                Open Instagram Reel Original URL ↗
+              </a>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 6: INTERACTIVE HTML FRAMES VIEWER
+           Demonstrates: <iframe name="member-preview-frame"> targeted by
+                         hyperlinks using the HTML target="" attribute
+           ==================================================================== -->
+      <section class="frame-showcase-card" aria-labelledby="frames-heading">
+        <h3 id="frames-heading" class="card-heading">
+          Live HTML Frames Viewer (<code>&lt;iframe&gt;</code> Target Switcher)
+        </h3>
+        <p class="section-lead">
+          Select any of our member tabs below to preview our independent webpages directly inside
+          this named <code>&lt;iframe&gt;</code> without leaving our main portal.
+        </p>
+
+        <nav class="frame-controls" aria-label="Member Frame Selector">
+          <a href="BIRUNGI RUTH - 2500703715/index.html" target="member-preview-frame" class="frame-btn">1. Ruth (25/U/03715/PS)</a>
+          <a href="KATUSIIME JOEL GILBERT - 2500703786/index.html" target="member-preview-frame" class="frame-btn">2. Joel (25/U/03786/EVE)</a>
+          <a href="NAKABUGO MARJO NABATANZI - 2500703959/index.html" target="member-preview-frame" class="frame-btn">3. Marjo (25/U/03959/PS)</a>
+          <a href="KASIBANTE HAROLD JORUM - 2500703778/index.html" target="member-preview-frame" class="frame-btn">4. Harold (25/U/03778/EVE)</a>
+          <a href="Ian Bwowe - 2500703749/index.html" target="member-preview-frame" class="frame-btn">5. Ian (25/U/03749/PS)</a>
+          <a href="CHELIMO RISPER - 2500703730/index.html" target="member-preview-frame" class="frame-btn">6. Risper (25/U/03730/EVE)</a>
+        </nav>
+
+        <div class="live-frame-box">
+          <iframe
+            name="member-preview-frame"
+            src="BIRUNGI RUTH - 2500703715/index.html"
+            title="Group 5 Member Live HTML Frame Viewer">
+          </iframe>
+        </div>
+      </section>
+
+      <!-- ====================================================================
+           SECTION 7: INTERACTIVE HTML5 CONTACT FORM
+           Demonstrates: <form>, <fieldset>, <legend>, <label for>, input types
+                         (text, email, tel, date, radio), <select>, <textarea>
+           ==================================================================== -->
+      <section class="form-card" aria-labelledby="contact-heading">
+        <h3 id="contact-heading" class="card-heading">Connect with Us (Group 5)</h3>
+        <p class="section-lead">
+          Send us a message, collaboration request, or academic feedback for our entire group or a specific member.
+        </p>
+
+        <form id="contact-form" action="#" method="post">
+          <fieldset class="form-fieldset">
+            <legend class="form-legend">Group 5 Communication Dispatch</legend>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="sender-name">Your Full Name *</label>
+                <input type="text" id="sender-name" name="sender_name" placeholder="e.g. Jane Doe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-email">Email Address *</label>
+                <input type="email" id="sender-email" name="sender_email" placeholder="name@domain.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="sender-phone">Phone Number</label>
+                <input type="tel" id="sender-phone" name="sender_phone" placeholder="+256 700 000 000">
+              </div>
+
+              <div class="form-group">
+                <label for="recipient-member">Direct Message To *</label>
+                <select id="recipient-member" name="recipient_member" required>
+                  <option value="All Group 5 Members">-- All of Us (Group 5) --</option>
+                  <option value="Birungi Ruth (25/U/03715/PS)">Birungi Ruth Akao – 25/U/03715/PS (Leader)</option>
+                  <option value="Katusiime Joel Gilbert (25/U/03786/EVE)">Katusiime Joel Gilbert – 25/U/03786/EVE</option>
+                  <option value="Nakabugo Marjo Nabatanzi (25/U/03959/PS)">Nakabugo Marjo Nabatanzi – 25/U/03959/PS</option>
+                  <option value="Kasibante Harold Jorum (25/U/03778/EVE)">Kasibante Harold Jorum – 25/U/03778/EVE</option>
+                  <option value="Bwowe Ian (25/U/03749/PS)">Bwowe Ian – 25/U/03749/PS</option>
+                  <option value="Chelimo Risper (25/U/03730/EVE)">Chelimo Risper – 25/U/03730/EVE</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="meeting-date">Preferred Meeting / Review Date</label>
+                <input type="date" id="meeting-date" name="meeting_date">
+              </div>
+
+              <div class="form-group">
+                <span class="group-label">Topic Category</span>
+                <div class="radio-group">
+                  <label class="radio-item">
+                    <input type="radio" name="topic_category" value="Coursework" checked> Coursework
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="topic_category" value="Technology"> Technology
+                  </label>
+                  <label class="radio-item">
+                    <input type="radio" name="topic_category" value="Business"> Business
+                  </label>
+                </div>
+              </div>
+
+              <div class="form-group full-width">
+                <label for="sender-message">Your Message or Feedback *</label>
+                <textarea id="sender-message" name="sender_message" rows="4" placeholder="Write your message for us here..." required></textarea>
+              </div>
+
+              <div class="form-group full-width">
+                <button type="submit" class="btn-submit">🚀 Send Message to Us</button>
+              </div>
+            </div>
+          </fieldset>
+        </form>
+      </section>
+
+    </main>
+
+    <!-- ====================================================================
+         SECTION 8: SEMANTIC PAGE FOOTER
+         ==================================================================== -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Group 5 · We are students at the College of Computing and Information Sciences (CoCIS), Makerere University.</p>
+      <p class="footer-sub">
+        IST2108 Web Systems &amp; Technologies · Built by us with Semantic HTML5, External CSS3 &amp; Modular JavaScript.
+      </p>
+    </footer>
+
+  </div>
+
+  <!-- Accessible Live Notification Toast (Controlled by script.js) -->
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <!-- External JavaScript File (Strict Separation of Behaviour) -->
+  <script src="script.js"></script>
+</body>
+</html>

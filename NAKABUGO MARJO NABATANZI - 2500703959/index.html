@@ -1,0 +1,252 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit     : IST2108 – Web Systems & Technologies
+     Group           : Group 5 (Member 3)
+     Student Name    : NAKABUGO MARJO NABATANZI
+     Registration No.: 25/U/03959/PS
+     Student Number  : 2500703959
+     Page Theme      : Haute Couture Rose Gold & Luxury Editorial
+
+     SEPARATION OF CONCERNS:
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet)
+       - Behaviour    : script.js  (External JS: Falling Rose Petals & Inquiry Form)
+
+     DOCUMENT SECTIONS:
+       Section 1 : Top Editorial Navigation (<header>, <nav>)
+       Section 2 : Profile Header & Dual Portrait Gallery (<figure>)
+       Section 3 : Expertise & Strategic Focus Chips
+       Section 4 : Active Embedded Video Clip (LINKS.docx – ftcZrl3K9XQ)
+       Section 5 : Business & Fragrance Matrix Table (rowspan & colspan)
+       Section 6 : Bespoke Inquiry Form (<form>, <fieldset>, <legend>)
+       Section 7 : Pagination & Semantic Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nakabugo Marjo Nabatanzi (25/U/03959/PS) – Haute Couture &amp; Business | Group 5</title>
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS3 Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated HTML5 Falling Rose Petals Canvas -->
+  <canvas id="petals-canvas" aria-hidden="true"></canvas>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1: TOP EDITORIAL NAVIGATION (<header> & <nav>)
+         ==================================================================== -->
+    <header>
+      <nav class="marjo-nav" aria-label="Group 5 Haute Couture Navigation">
+        <div class="logo-text">🌸 My Maison</div>
+        <div class="marjo-nav-links">
+          <a href="../index.html">⌂ Home</a>
+          <a href="../BIRUNGI RUTH - 2500703715/index.html">1. Ruth (Leader)</a>
+          <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">2. Joel</a>
+          <a href="index.html" class="active">3. Marjo</a>
+          <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">4. Harold</a>
+          <a href="../Ian Bwowe - 2500703749/index.html">5. Ian</a>
+          <a href="../CHELIMO RISPER - 2500703730/index.html">6. Risper</a>
+          <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">🌙 Dark Mode</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Editorial Card -->
+    <main class="marjo-card">
+
+      <!-- ==================================================================
+           SECTION 2: PROFILE HEADER & DUAL PORTRAIT GALLERY (<figure>)
+           ================================================================== -->
+      <section class="profile-header" aria-labelledby="student-name">
+        <div class="badge-pill-group">
+          <span class="badge-pill">Member 3 · Group 5</span>
+          <span class="badge-pill gold">Reg: 25/U/03959/PS</span>
+          <span class="badge-pill gold">Std No: 2500703959</span>
+        </div>
+
+        <h1 id="student-name">NAKABUGO MARJO NABATANZI <span class="reg-inline">(25/U/03959/PS)</span></h1>
+        <blockquote class="quote">
+          “Good business smells like success. I cultivate bespoke luxury, brand storytelling, and
+          visionary digital enterprise.”
+        </blockquote>
+
+        <div class="photo-gallery-dual">
+          <figure class="photo-oval" title="Portrait Study 1">
+            <img src="photo.jpg" alt="Nakabugo Marjo Nabatanzi Portrait Study 1">
+            <figcaption class="sr-only">Portrait Study 1</figcaption>
+          </figure>
+          <figure class="photo-oval" title="Portrait Study 2">
+            <img src="photo2.jpg" alt="Nakabugo Marjo Nabatanzi Portrait Study 2">
+            <figcaption class="sr-only">Portrait Study 2</figcaption>
+          </figure>
+        </div>
+
+        <address class="contact-row">
+          <a href="tel:+25670455687">📞 +256 704 556 87</a>
+          <a href="mailto:nakabugomarjo@gmail.com">✉️ nakabugomarjo@gmail.com</a>
+        </address>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 3: EXPERTISE & STRATEGIC FOCUS
+           ================================================================== -->
+      <section class="marjo-section centered" aria-labelledby="focus-heading">
+        <h2 id="focus-heading" class="marjo-heading">Expertise &amp; Strategic Focus</h2>
+        <div class="chips-center">
+          <span class="marjo-chip">💼 Business Venture Development</span>
+          <span class="marjo-chip">👗 Fashion Aesthetics &amp; Apparel</span>
+          <span class="marjo-chip">🌷 Luxury Scents &amp; Fragrance Chemistry</span>
+          <span class="marjo-chip">🎵 Audiophile Rhythms &amp; Harmonies</span>
+          <span class="marjo-chip">📈 Brand Portfolio Management</span>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 4: ACTIVE EMBEDDED VIDEO CLIP (FROM LINKS.DOCX)
+           ================================================================== -->
+      <section class="marjo-section centered" aria-labelledby="video-heading">
+        <h2 id="video-heading" class="marjo-heading">Featured Video Clip – My Visual Spotlight</h2>
+        <p class="marjo-sub">
+          My featured lifestyle and beauty clip playing directly on my page:
+        </p>
+
+        <div class="marjo-video-wrap">
+          <iframe
+            src="https://www.youtube.com/embed/ftcZrl3K9XQ"
+            title="Nakabugo Marjo Featured Beauty &amp; Lifestyle Clip"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+
+        <div>
+          <a
+            href="https://youtu.be/ftcZrl3K9XQ?si=CDMepoqG05_4hBVP"
+            target="_blank"
+            rel="noopener"
+            class="video-direct-btn">
+            🔗 Open My Video on YouTube ↗
+          </a>
+        </div>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 5: BUSINESS & FRAGRANCE MATRIX TABLE (rowspan & colspan)
+           ================================================================== -->
+      <section class="marjo-section" aria-labelledby="table-heading">
+        <h2 id="table-heading" class="marjo-heading centered">
+          Bespoke Fragrance &amp; Business Enterprise Matrix
+        </h2>
+        <p class="marjo-sub centered">
+          My product tiers and business consulting offerings organized in semantic HTML5 table markup:
+        </p>
+
+        <table class="marjo-table">
+          <caption>Table 4.1: Nakabugo Marjo Nabatanzi (25/U/03959/PS) – My Product &amp; Consulting Portfolio</caption>
+          <thead>
+            <tr>
+              <th scope="col" rowspan="2">Fragrance Tier</th>
+              <th scope="col" rowspan="2">Key Olfactory Notes</th>
+              <th scope="colgroup" colspan="2">Market Architecture</th>
+              <th scope="col" rowspan="2">Enterprise Launch</th>
+            </tr>
+            <tr>
+              <th scope="col">Volume / Format</th>
+              <th scope="col">Target Audience</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="rowgroup" rowspan="2">Haute Couture Signature</th>
+              <td>Damask Rose, Sandalwood &amp; Bergamot</td>
+              <td>100ml Eau De Parfum</td>
+              <td>Luxury &amp; Executive</td>
+              <td class="status-rose">Q1 2027</td>
+            </tr>
+            <tr>
+              <td>White Jasmine, Amber &amp; Vanilla</td>
+              <td>50ml Artisanal Mist</td>
+              <td>Lifestyle &amp; Events</td>
+              <td class="status-rose">In Stock</td>
+            </tr>
+            <tr>
+              <th scope="row">Bespoke Business Consulting</th>
+              <td colspan="3" class="cell-highlight-pink">
+                Digital Brand Valuation · Technopreneurship Commercialization · Client Experience Design
+              </td>
+              <td class="status-emerald">Ongoing</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="5" class="tfoot-center">
+                Marjo Maison · Group 5 Brand &amp; Commerce Division
+              </td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 6: INTERACTIVE LUXURY INQUIRY FORM (<form>, <fieldset>)
+           ================================================================== -->
+      <section class="marjo-form" aria-labelledby="form-heading">
+        <h2 id="form-heading" class="sr-only">Bespoke Scent and Partnership Inquiry Form</h2>
+        <form id="marjo-order-form" action="#" method="post">
+          <fieldset>
+            <legend>Bespoke Scent &amp; Partnership Inquiry</legend>
+
+            <label for="client-name">Your Full Name *</label>
+            <input type="text" id="client-name" name="client_name" required placeholder="e.g. Lady Vivienne">
+
+            <label for="client-email">Email Address *</label>
+            <input type="email" id="client-email" name="client_email" required placeholder="vivienne@couture.com">
+
+            <label for="scent-choice">Select Fragrance Collection / Service</label>
+            <select id="scent-choice" name="scent_choice">
+              <option value="Damask Rose Eau De Parfum">Damask Rose Signature Eau De Parfum</option>
+              <option value="White Jasmine &amp; Amber Mist">White Jasmine &amp; Amber Artisanal Mist</option>
+              <option value="Custom Scent Formulation">Private Custom Scent Formulation</option>
+              <option value="Fashion Brand Consultation">Fashion Brand Marketing Consultation</option>
+            </select>
+
+            <label for="order-notes">Inquiry Details or Special Notes</label>
+            <textarea id="order-notes" name="order_notes" rows="3" placeholder="Tell me about your preferred scent notes or event date..."></textarea>
+
+            <button type="submit" class="btn-rose">🌷 Send Luxury Inquiry to Me</button>
+            <div id="marjo-alert" class="marjo-alert" role="status" aria-live="polite"></div>
+          </fieldset>
+        </form>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 7: PAGINATION & FOOTER
+           ================================================================== -->
+      <nav class="marjo-pager" aria-label="Member Page Navigation">
+        <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">← Previous: Katusiime Joel (Member 2)</a>
+        <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">Next: Kasibante Harold (Member 4) →</a>
+      </nav>
+
+      <footer class="marjo-footer">
+        <p>Nakabugo Marjo Nabatanzi · Reg No: 25/U/03959/PS · Student No: 2500703959 · IST2108 Group 5</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

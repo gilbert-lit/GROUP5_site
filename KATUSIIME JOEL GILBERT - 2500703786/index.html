@@ -1,0 +1,382 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit     : IST2108 – Web Systems & Technologies
+     Group           : Group 5 (Member 2)
+     Student Name    : KATUSIIME JOEL GILBERT
+     Registration No.: 25/U/03786/EVE
+     Student Number  : 2500703786
+     Page Theme      : Neon Photography Studio & Engineering Lab (Dark & Light)
+
+     SEPARATION OF CONCERNS:
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet + Camera Backdrop)
+       - Behaviour    : script.js  (External JS: Vivid Studio Canvas, Theme & Form)
+
+     DOCUMENT SECTIONS:
+       Section 1 : Moving Top Studio Banner & Navigation Bar (<header>, <nav>)
+       Section 2 : Reversed Profile Spotlight & Expanded Face-Focused Portrait
+       Section 3 : Two-Column Media Bento (Competencies, Fave Album & Masterclass)
+       Section 4 : Bottom Split (Skills & Gear Table + Interactive Booking Form)
+       Section 5 : Pagination & Semantic Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Katusiime Joel Gilbert (25/U/03786/EVE) – Photography &amp; Engineering | Group 5</title>
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS3 Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Layered Camera Gear Backdrop + Atmospheric Veil + Vivid Studio Canvas -->
+  <div class="camera-backdrop" aria-hidden="true"></div>
+  <div class="backdrop-veil" aria-hidden="true"></div>
+  <canvas id="studio-canvas" aria-hidden="true"></canvas>
+
+  <!-- ====================================================================
+       SECTION 1A: MOVING TOP BANNER (STICKY NEON STUDIO MARQUEE)
+       ==================================================================== -->
+  <div class="studio-ticker" aria-hidden="true">
+    <div class="studio-ticker-track">
+      <span>📸 KATUSIIME JOEL GILBERT · REG NO: 25/U/03786/EVE · STD NO: 2500703786 · NEON PHOTOGRAPHY STUDIO &amp; ENGINEERING LAB · C++ · JAVA · ORACLE DATABASE · 50MM PRIME OPTICS · GROUP 5 CoCIS · </span>
+      <span>📸 KATUSIIME JOEL GILBERT · REG NO: 25/U/03786/EVE · STD NO: 2500703786 · NEON PHOTOGRAPHY STUDIO &amp; ENGINEERING LAB · C++ · JAVA · ORACLE DATABASE · 50MM PRIME OPTICS · GROUP 5 CoCIS · </span>
+    </div>
+  </div>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1B: TOP STUDIO NAVIGATION BAR (<header> & <nav>)
+         ==================================================================== -->
+    <header>
+      <nav class="studio-nav" aria-label="Group 5 Studio Navigation">
+        <div class="brand-title">📸 MY STUDIO &amp; LABS</div>
+        <div class="studio-nav-actions">
+          <div class="studio-nav-links">
+            <a href="../index.html">⌂ Home</a>
+            <a href="../BIRUNGI RUTH - 2500703715/index.html">1. Ruth (Leader)</a>
+            <a href="index.html" class="active">2. Joel</a>
+            <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">3. Marjo</a>
+            <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">4. Harold</a>
+            <a href="../Ian Bwowe - 2500703749/index.html">5. Ian</a>
+            <a href="../CHELIMO RISPER - 2500703730/index.html">6. Risper</a>
+          </div>
+          <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">
+            🌙 Dark Mode
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Studio Layout -->
+    <main class="studio-shell">
+
+      <!-- ==================================================================
+           SECTION 2: REVERSED SPOTLIGHT HERO & EXPANDED PORTRAIT (<figure>)
+           ================================================================== -->
+      <section class="studio-card hero-spotlight" aria-labelledby="student-name">
+        <div class="hero-details">
+          <div class="badge-row">
+            <span class="badge">Member 2 · Group 5</span>
+            <span class="badge blue">Reg: 25/U/03786/EVE</span>
+            <span class="badge blue">Std No: 2500703786</span>
+          </div>
+
+          <h1 id="student-name">KATUSIIME JOEL GILBERT</h1>
+          <p class="reg-subtitle">Makerere University · Reg No: <code>25/U/03786/EVE</code> · Student No: <code>2500703786</code></p>
+
+          <blockquote class="quote-box">
+            “I frame the world through cinematic composition, then I engineer the backend with
+            robust C++, Java, and Oracle Database Management.”
+          </blockquote>
+
+          <div class="studio-hud-row">
+            <div class="hud-stat">
+              <span class="hud-val">50mm f/1.8</span>
+              <span class="hud-lbl">Portrait Optics</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-val">C++ / Java</span>
+              <span class="hud-lbl">Systems Stack</span>
+            </div>
+            <div class="hud-stat">
+              <span class="hud-val">Oracle SQL</span>
+              <span class="hud-lbl">Database Admin</span>
+            </div>
+          </div>
+
+          <address class="contact-info">
+            <div>📞 <strong>Telephone:</strong> <a href="tel:+256706591864">+256 706 591 864</a></div>
+            <div>✉️ <strong>Email:</strong> <a href="mailto:gilbertkatusiime0@gmail.com">gilbertkatusiime0@gmail.com</a></div>
+          </address>
+        </div>
+
+        <!-- Expanded Viewfinder Portrait Frame Properly Displaying Owner's Face -->
+        <figure class="viewfinder-frame">
+          <img src="photo.jpg" alt="Portrait of Katusiime Joel Gilbert">
+          <figcaption class="viewfinder-tag">KATUSIIME JOEL GILBERT · ISO 400 · f/1.8</figcaption>
+        </figure>
+      </section>
+
+      <!-- ==================================================================
+           SECTION 3: TWO-COLUMN STUDIO MEDIA & SKILLS BENTO GRID
+           ================================================================== -->
+      <div class="studio-bento-grid">
+
+        <!-- Left Column: Competencies + Fave Album (Drake) -->
+        <div class="bento-col">
+          <section class="studio-card compact-card" aria-labelledby="skills-heading">
+            <span class="badge">⚡ My Craft &amp; Passions</span>
+            <h2 id="skills-heading" class="section-heading">Core Competencies &amp; Interests</h2>
+
+            <div class="skills-block">
+              <h3 class="sub-label">Technical &amp; Studio Skills</h3>
+              <div class="tag-container">
+                <span class="studio-chip">📸 Portrait &amp; Event Photography</span>
+                <span class="studio-chip">⚡ C++ Systems Programming</span>
+                <span class="studio-chip">☕ Java Enterprise Logic</span>
+                <span class="studio-chip">🗄️ Oracle Database Administration</span>
+                <span class="studio-chip">🎨 Lightroom &amp; Darkroom Grading</span>
+              </div>
+            </div>
+
+            <div class="skills-block spaced">
+              <h3 class="sub-label">My Personal Passions</h3>
+              <div class="tag-container">
+                <span class="studio-chip">👗 Fashion &amp; Runway Aesthetics</span>
+                <span class="studio-chip">🎵 Audiophile Sound &amp; Hip Hop</span>
+                <span class="studio-chip">🎬 Cinematic Film Scoring</span>
+                <span class="studio-chip">🪩 Clubbing &amp; Nightlife Culture</span>
+              </div>
+            </div>
+          </section>
+
+          <!-- Fave Album (Drake Photo + Active YouTube Playlist) -->
+          <section class="studio-card fave-album-section" aria-labelledby="album-heading">
+            <span class="badge">🎵 My Fave Album</span>
+            <h2 id="album-heading" class="section-heading">Drake – ICEMAN (Full Album)</h2>
+            <p class="section-sub">
+              My go-to studio and late-night coding playlist — streaming directly right here:
+            </p>
+
+            <div class="album-showcase">
+              <figure class="drake-photo-card">
+                <img src="drake.jpg" alt="Portrait of Drake for my favourite album">
+                <figcaption class="drake-caption">
+                  <strong>DRAKE</strong>
+                  <span>ICEMAN · Full Album Playlist</span>
+                </figcaption>
+              </figure>
+
+              <div class="album-player-col">
+                <div class="video-wrap flush">
+                  <iframe
+                    src="https://www.youtube.com/embed/videoseries?list=PLxA687tYuMWjz1i2hfNzECfDF1ziwWWvt"
+                    title="Drake - ICEMAN (Full Album) YouTube Playlist"
+                    referrerpolicy="strict-origin-when-cross-origin"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                  </iframe>
+                </div>
+
+                <div class="action-row">
+                  <a
+                    href="https://youtube.com/playlist?list=PLxA687tYuMWjz1i2hfNzECfDF1ziwWWvt&si=JTG4ZKOzBfURCx7k"
+                    target="_blank"
+                    rel="noopener"
+                    class="studio-link-btn">
+                    🎧 Open Full Playlist on YouTube ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Right Column: Fave Photography Masterclass Video + Studio Gear Note -->
+        <div class="bento-col">
+          <section class="studio-card compact-card full-height-card" aria-labelledby="photo-video-heading">
+            <span class="badge blue">📸 My Fave Photography Page</span>
+            <h2 id="photo-video-heading" class="section-heading">
+              Photography Basics in 10 Minutes – David Manning
+            </h2>
+            <p class="section-sub">
+              My favourite photography tutorial and visual masterclass playing directly in-frame on my page:
+            </p>
+
+            <div class="video-wrap">
+              <iframe
+                src="https://www.youtube.com/embed/V7z7BAZdt2M"
+                title="Photography Basics in 10 Minutes – My Fave Photography Page"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+            </div>
+
+            <div class="gear-callout">
+              <h3>📷 My Dual-Body &amp; Editing Workflow</h3>
+              <p>
+                As shown in my studio camera backdrop, I combine prime 50mm portrait optics and telephoto
+                zooms with MacBook-based tethered shooting, Lightroom grading, and database-backed media indexing.
+              </p>
+            </div>
+
+            <div class="action-row">
+              <a
+                href="https://youtu.be/V7z7BAZdt2M?si=WGeGFzbUBmVhsRIt"
+                target="_blank"
+                rel="noopener"
+                class="studio-link-btn blue">
+                📸 Visit My Fave Photography Video on YouTube ↗
+              </a>
+            </div>
+          </section>
+        </div>
+
+      </div>
+
+      <!-- ==================================================================
+           SECTION 4: TWO-COLUMN BOTTOM SPLIT (TABLE + BOOKING FORM)
+           ================================================================== -->
+      <div class="studio-bottom-grid">
+
+        <!-- Semantic Skills & Equipment Table (rowspan & colspan) -->
+        <section class="studio-card table-panel" aria-labelledby="matrix-heading">
+          <h2 id="matrix-heading" class="section-heading">My Technical Skills &amp; Gear Matrix</h2>
+          <p class="section-sub">
+            My engineering stack and photography hardware structured in semantic HTML5 markup:
+          </p>
+
+          <div class="table-scroll">
+            <table class="studio-table">
+              <caption>Table 3.1: Katusiime Joel Gilbert (25/U/03786/EVE) – Competency &amp; Gear Matrix</caption>
+              <thead>
+                <tr>
+                  <th scope="col" rowspan="2">Domain</th>
+                  <th scope="col" rowspan="2">Stack / Equipment</th>
+                  <th scope="colgroup" colspan="2">Proficiency</th>
+                  <th scope="col" rowspan="2">Coursework Application</th>
+                </tr>
+                <tr>
+                  <th scope="col">Theory</th>
+                  <th scope="col">Hands-On</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="rowgroup" rowspan="2">Software Engineering</th>
+                  <td>C++ Core &amp; Data Structures</td>
+                  <td>Advanced</td>
+                  <td>Senior Practical</td>
+                  <td>Algorithmic optimization &amp; memory control</td>
+                </tr>
+                <tr>
+                  <td>Java &amp; JDBC</td>
+                  <td>Advanced</td>
+                  <td>Fullstack</td>
+                  <td>Enterprise backend &amp; socket programming</td>
+                </tr>
+                <tr>
+                  <th scope="row">Database</th>
+                  <td>Oracle SQL &amp; PL/SQL Tuning</td>
+                  <td colspan="2" class="cell-highlight-blue">Enterprise Certified Focus</td>
+                  <td>Database Administration (IST2107) practicals</td>
+                </tr>
+                <tr>
+                  <th scope="row">Photography</th>
+                  <td>Canon / Sony &amp; 50mm Prime Lens</td>
+                  <td>Expert</td>
+                  <td>Lead Artist</td>
+                  <td>Our Group 5 portraits &amp; portfolio imagery</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="5" class="tfoot-note">
+                    Katusiime Joel Gilbert (25/U/03786/EVE) · Department of Information Systems
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+        </section>
+
+        <!-- Interactive Booking & Consultation Form -->
+        <section class="studio-card studio-form" aria-labelledby="booking-heading">
+          <h2 id="booking-heading" class="form-title">Book a Session with Me</h2>
+          <p class="section-sub">Schedule portrait shoots, event photography, or C++/Java/Oracle tutoring with me.</p>
+
+          <form id="studio-booking-form" action="#" method="post">
+            <fieldset class="studio-fieldset">
+              <legend class="studio-legend">My Studio Booking Dispatch</legend>
+
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="client-name">Your Full Name *</label>
+                  <input type="text" id="client-name" name="client_name" required placeholder="e.g. Alex Hunter">
+                </div>
+
+                <div class="form-group">
+                  <label for="client-email">Email Address *</label>
+                  <input type="email" id="client-email" name="client_email" required placeholder="alex@domain.com">
+                </div>
+
+                <div class="form-group">
+                  <label for="service-type">Required Service</label>
+                  <select id="service-type" name="service_type">
+                    <option value="Portrait Photography">Portrait &amp; Headshot Photography</option>
+                    <option value="Fashion Shoot">Fashion &amp; Brand Creative Shoot</option>
+                    <option value="C++ / Java Tutoring">C++ / Java Coding Consultation</option>
+                    <option value="Oracle Database Tuning">Oracle Database Support</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="shoot-date">Preferred Date</label>
+                  <input type="date" id="shoot-date" name="shoot_date">
+                </div>
+
+                <div class="form-group full-span">
+                  <label for="session-notes">Project Vision / Specific Requirements</label>
+                  <textarea id="session-notes" name="session_notes" rows="3" placeholder="Tell me about the mood, location, or technical requirements..."></textarea>
+                </div>
+
+                <div class="form-group full-span">
+                  <button type="submit" class="btn-neon">⚡ Send Booking Request to Me</button>
+                  <div id="studio-alert" class="studio-alert" role="status" aria-live="polite"></div>
+                </div>
+              </div>
+            </fieldset>
+          </form>
+        </section>
+
+      </div>
+
+      <!-- ==================================================================
+           SECTION 5: PAGINATION & FOOTER
+           ================================================================== -->
+      <nav class="pager-nav" aria-label="Member Page Navigation">
+        <a href="../BIRUNGI RUTH - 2500703715/index.html">← Previous: Birungi Ruth (Leader)</a>
+        <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">Next: Nakabugo Marjo (Member 3) →</a>
+      </nav>
+
+      <footer class="studio-footer">
+        <p>Katusiime Joel Gilbert · Reg No: 25/U/03786/EVE · Student No: 2500703786 · IST2108 Group 5</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>

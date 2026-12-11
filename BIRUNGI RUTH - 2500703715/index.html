@@ -1,0 +1,278 @@
+<!-- ==========================================================================
+     MAKERERE UNIVERSITY
+     College of Computing and Information Sciences (CoCIS)
+     Course Unit     : IST2108 – Web Systems & Technologies
+     Group           : Group 5 (Group Leader)
+     Student Name    : BIRUNGI RUTH AKAO
+     Registration No.: 25/U/03715/PS
+     Student Number  : 2500703715
+     Page Theme      : Cyber Matrix Terminal (Dark Developer Console)
+
+     SEPARATION OF CONCERNS:
+       - Structure    : index.html (Semantic HTML5, zero inline CSS)
+       - Presentation : style.css  (External CSS3 Stylesheet)
+       - Behaviour    : script.js  (External JS: Matrix Rain Canvas & Form Handler)
+
+     DOCUMENT SECTIONS:
+       Section 1 : Top Navigation Bar (<header>, <nav>)
+       Section 2 : Leader Profile, Framed Portrait (<figure>) & Contact Info
+       Section 3 : Technical Competencies & Personal Interests
+       Section 4 : Active Embedded Video Stream (Instagram Reel <iframe>)
+       Section 5 : Academic Course Schedule Table (<table>, rowspan, colspan)
+       Section 6 : Interactive Task Dispatch Form (<form>, <fieldset>)
+       Section 7 : Pagination & Semantic Footer (<footer>)
+     ========================================================================== -->
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Birungi Ruth Akao (25/U/03715/PS) – Group 5 Leader | Terminal Profile</title>
+
+  <!-- External Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Space+Grotesk:wght@500;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS3 Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Animated HTML5 Matrix Rain Canvas & CRT Scanline Overlay -->
+  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+  <div class="terminal-scanlines" aria-hidden="true"></div>
+
+  <div class="container">
+
+    <!-- ====================================================================
+         SECTION 1: TOP NAVIGATION BAR (<header> & <nav>)
+         ==================================================================== -->
+    <header>
+      <nav class="term-nav" aria-label="Group 5 Terminal Navigation">
+        <div class="term-prompt">$ group5@node:~/ruth#</div>
+        <div class="term-nav-links">
+          <a href="../index.html">⌂ Home Portal</a>
+          <a href="index.html" class="active">1. Ruth (Leader)</a>
+          <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">2. Joel</a>
+          <a href="../NAKABUGO MARJO NABATANZI - 2500703959/index.html">3. Marjo</a>
+          <a href="../KASIBANTE HAROLD JORUM - 2500703778/index.html">4. Harold</a>
+          <a href="../Ian Bwowe - 2500703749/index.html">5. Ian</a>
+          <a href="../CHELIMO RISPER - 2500703730/index.html">6. Risper</a>
+          <button type="button" id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle dark and light mode">🌙 Dark Mode</button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Terminal Window -->
+    <main class="terminal-window">
+      <div class="window-header">
+        <div class="window-buttons" aria-hidden="true">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+        </div>
+        <div>leader_session_v2.6.sh — bash</div>
+        <div class="window-encoding">UTF-8</div>
+      </div>
+
+      <div class="window-body">
+
+        <!-- ==================================================================
+             SECTION 2: LEADER PROFILE & FRAMED PORTRAIT (<figure>)
+             ================================================================== -->
+        <section class="profile-hero" aria-labelledby="student-name">
+          <figure class="photo-frame">
+            <img src="photo.jpg" alt="Portrait of Birungi Ruth Akao, Group 5 Leader">
+            <figcaption class="photo-tag">LEADER AUTH VERIFIED</figcaption>
+          </figure>
+
+          <div class="profile-meta">
+            <div class="id-badge-group">
+              <span class="id-pill leader">★ Group 5 Leader</span>
+              <span class="id-pill">Reg: 25/U/03715/PS</span>
+              <span class="id-pill">Std No: 2500703715</span>
+            </div>
+
+            <h1 id="student-name">BIRUNGI RUTH AKAO <span class="reg-inline">(25/U/03715/PS)</span></h1>
+            <p class="cmd-line">&gt; whoami --role --mission</p>
+            <p class="term-bio">
+              “I lead our team one line of code at a time — architecting systems, reviewing pull
+              requests, and guiding Group 5 towards academic excellence.”
+            </p>
+
+            <address class="term-contact">
+              <div>📞 <strong>Telephone:</strong> <a href="tel:+256701714150">+256 701 714 150</a></div>
+              <div>✉️ <strong>Email:</strong> <a href="mailto:ruth.b.london@gmail.com">ruth.b.london@gmail.com</a></div>
+            </address>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 3: TECHNICAL COMPETENCIES & PERSONAL INTERESTS
+             ================================================================== -->
+        <section class="term-section" aria-labelledby="skills-heading">
+          <h2 id="skills-heading" class="cmd-heading green">&gt; cat profile/competencies.json</h2>
+          <div class="chips">
+            <span class="chip">Fullstack Programming</span>
+            <span class="chip">Python &amp; Django</span>
+            <span class="chip">Database Architecture</span>
+            <span class="chip">Git &amp; Version Control</span>
+            <span class="chip">Agile Project Coordination</span>
+          </div>
+
+          <h3 class="cmd-heading yellow spaced">&gt; cat profile/interests.log</h3>
+          <div class="chips">
+            <span class="chip">Movies &amp; Cinema 🎬</span>
+            <span class="chip">Music &amp; Audiophile Tracks 🎵</span>
+            <span class="chip">Tech Books &amp; Literature 📚</span>
+            <span class="chip">UI/UX Crafting 💻</span>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 4: ACTIVE EMBEDDED VIDEO STREAM (LINKS.DOCX)
+             Demonstrates: Embedded Instagram Reel <iframe> playing directly
+             ================================================================== -->
+        <section class="video-section" aria-labelledby="media-heading">
+          <h2 id="media-heading" class="cmd-heading green">&gt; ./stream_my_media --reel</h2>
+          <p class="term-note">
+            My featured Instagram Reel playing directly on my page.
+          </p>
+
+          <div class="video-frame-container reel-frame">
+            <iframe
+              src="https://www.instagram.com/reel/DZia81EOym8/embed/"
+              title="Birungi Ruth Instagram Reel"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="link-row">
+            <a
+              href="https://www.instagram.com/reel/DZia81EOym8/?cnvx=YTQ1YXNlaTl5cjR4........."
+              target="_blank"
+              rel="noopener"
+              class="link-pill">
+              🔗 Open My Instagram Reel Link ↗
+            </a>
+          </div>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 5: ACADEMIC COURSE SCHEDULE TABLE (rowspan & colspan)
+             Demonstrates: <table>, <caption>, <thead>, <tbody>, <tfoot>
+             ================================================================== -->
+        <section class="term-section" aria-labelledby="schedule-heading">
+          <h2 id="schedule-heading" class="cmd-heading green">
+            &gt; sql_query "SELECT * FROM leader_course_schedule"
+          </h2>
+          <p class="term-note">
+            My weekly academic and sprint schedule modeled in semantic HTML5 table markup:
+          </p>
+
+          <table class="term-table">
+            <caption>Table 2.1: Birungi Ruth Akao (25/U/03715/PS) – My Weekly Academic &amp; Sprint Schedule</caption>
+            <thead>
+              <tr>
+                <th scope="col" rowspan="2">Day</th>
+                <th scope="colgroup" colspan="2">Morning Session</th>
+                <th scope="colgroup" colspan="2">Afternoon Session</th>
+                <th scope="col" rowspan="2">Sprint Status</th>
+              </tr>
+              <tr>
+                <th scope="col">08:00 - 10:00</th>
+                <th scope="col">10:00 - 12:00</th>
+                <th scope="col">14:00 - 16:00</th>
+                <th scope="col">16:00 - 18:00</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Monday</th>
+                <td colspan="2" class="cell-highlight-green">IST2108 Web Systems Lecture</td>
+                <td>Group 5 Standup</td>
+                <td>Lab Coding</td>
+                <td class="status-green">COMPLETED</td>
+              </tr>
+              <tr>
+                <th scope="row">Wednesday</th>
+                <td>Database Admin</td>
+                <td>CCNA Networking</td>
+                <td colspan="2" class="cell-highlight-cyan">Full Group Code Review &amp; Testing</td>
+                <td class="status-yellow">IN_PROGRESS</td>
+              </tr>
+              <tr>
+                <th scope="row">Friday</th>
+                <td colspan="4" class="cell-center">Milestone Submission &amp; Free Hosting Deployment Verification</td>
+                <td class="status-green">READY</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="6" class="cell-center">
+                  CoCIS Semester 1 (2026/2027) · Group 5 Leadership Log
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 6: INTERACTIVE TASK DISPATCH FORM (<form>, <fieldset>)
+             ================================================================== -->
+        <section class="term-section" aria-labelledby="form-heading">
+          <h2 id="form-heading" class="cmd-heading green">
+            &gt; ./open_dispatch_form --recipient "Birungi Ruth"
+          </h2>
+
+          <form id="terminal-form" class="term-form" action="#" method="post">
+            <fieldset>
+              <legend>Task &amp; Code Review Dispatch</legend>
+
+              <div class="form-row">
+                <label for="caller-name">Your Call Sign / Student Name *</label>
+                <input type="text" id="caller-name" name="caller_name" required placeholder="e.g. Joel Gilbert">
+              </div>
+
+              <div class="form-row">
+                <label for="task-type">Task Category</label>
+                <select id="task-type" name="task_type">
+                  <option value="code_review">Code Review / PR Verification</option>
+                  <option value="sprint_meeting">Group 5 Sprint Sync Meeting</option>
+                  <option value="db_tuning">Database Optimization</option>
+                  <option value="deployment">Hosting &amp; CI/CD Support</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="task-input">Task Details &amp; Description *</label>
+                <textarea id="task-input" name="task_details" rows="3" required placeholder="Enter instructions or a query for me..."></textarea>
+              </div>
+
+              <button type="submit" class="term-btn">&gt; EXECUTE_DISPATCH</button>
+              <div id="term-alert" class="form-alert" role="status" aria-live="polite"></div>
+            </fieldset>
+          </form>
+        </section>
+
+        <!-- ==================================================================
+             SECTION 7: PAGINATION & FOOTER
+             ================================================================== -->
+        <nav class="pager-links" aria-label="Member Page Navigation">
+          <a href="../index.html">← Return to Our Group 5 Portal</a>
+          <a href="../KATUSIIME JOEL GILBERT - 2500703786/index.html">Next: Katusiime Joel (Member 2) →</a>
+        </nav>
+
+        <footer class="term-footer">
+          <p>Birungi Ruth Akao · Reg No: 25/U/03715/PS · Student No: 2500703715 · IST2108 Group 5</p>
+        </footer>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- External JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
